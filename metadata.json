@@ -1,0 +1,5 @@
+{
+  "name": "zeni-pilot",
+  "description": "A collaborative household expense management application named Zeni Pilot. Users can register, manage family members, and log expenses with a simple comma-separated format. The app automatically calculates and helps settle balances between members.",
+  "requestFramePermissions": []
+}
